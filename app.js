@@ -128,12 +128,12 @@ const MOCK = {
 
 /* ============================================================
    CONFIG
-   API_BASE: локально → порт 8001, на проде → api.cryptopilot.se
+   API_BASE: локально → порт 8001, на проде → api.cryptopilot.ai
    ============================================================ */
 const API_BASE = (
   window.location.hostname === "localhost" ||
   window.location.hostname === "127.0.0.1"
-) ? "http://127.0.0.1:8001" : "https://api.cryptopilot.se";
+) ? "http://127.0.0.1:8001" : "https://api.cryptopilot.ai";
 
 const APP_VERSION = "v1.0";
 
